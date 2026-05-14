@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.RaithaVarta" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/bg</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primaryDark</item>
+
+        <!-- Optional: remove action bar shadow -->
+        <item name="android:windowContentTransitions">true</item>
+
+    </style>
+
+</resources>

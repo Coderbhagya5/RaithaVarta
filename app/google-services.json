@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962725371699",
+    "project_id": "raithavarta-3bacf",
+    "storage_bucket": "raithavarta-3bacf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962725371699:android:d69bade4c3032a9af8a846",
+        "android_client_info": {
+          "package_name": "com.example.raithavarta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX85fjG2D_3ao5PSuD7ajQNxely1YCcVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
